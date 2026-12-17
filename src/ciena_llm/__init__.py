@@ -159,6 +159,7 @@ class ClimateImpactExtractor:
                     ),
                 }
                 result = self.self_criticism_chain.invoke(self_criticism_input_data)
+                input_data["text"] = result["output"]
                 extracted_data = result["output"]
 
             # Response Parsing step (if enabled)
